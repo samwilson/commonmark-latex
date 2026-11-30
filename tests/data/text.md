@@ -4,8 +4,8 @@ Second paragraph & entities.
 
 Characters that should display as-is but which may also be escaped:
 
-* Tilde: ~ \~
-* Caret: ^ \^
+* Tilde: ~ \~ a~b
+* Caret: ^ \^ 5^6
 * Ampersand: & \&
 * Dollar: $ \$
 * Hash: # \#
