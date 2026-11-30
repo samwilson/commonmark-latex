@@ -24,9 +24,9 @@ final class SpecialCharsParser implements InlineParserInterface
         if (\in_array($char, ['&', '%', '$', '#', '_', '{', '}'], true)) {
             $charEscaped = '\\' . $char;
         } elseif ($char === '~') {
-            $charEscaped = '\\textasciitilde';
+            $charEscaped = '\\textasciitilde{}';
         } elseif ($char === '^') {
-            $charEscaped = '\\textasciicircum';
+            $charEscaped = '\\textasciicircum{}';
         }
 
         if ($charEscaped) {
