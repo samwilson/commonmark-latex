@@ -38,6 +38,14 @@ $latex = $converter->convert('*Markdown* content goes here!')->getContent();
 
 Output: `\emph{Markdown} content goes here!`
 
+## Notes
+
+* Source code blocks (triple-backticks) are rendered as `lstlisting` environments,
+  and require the ['listings' package](https://en.wikibooks.org/wiki/LaTeX/Source_Code_Listings#The_listings_package).
+* Markdown supports six heading levels, which are mapped to
+  LaTeX's five levels of `section`, `subsection`, `subsubsection`, `paragraph`, and `subparagraph`.
+  Note that levels five *and* six will both be rendered as `subparagraph`.
+
 ## License
 
 Copyright © 2022 Sam Wilson https://samwilson.id.au/

@@ -26,6 +26,8 @@ class HeadingRenderer implements NodeRendererInterface
             $sec = 'subsubsection';
         } elseif ($node->getLevel() === 4) {
             $sec = 'paragraph';
+        } elseif ($node->getLevel() === 5 || $node->getLevel() === 6) {
+            $sec = 'subparagraph';
         }
 
         return '\\' . $sec . '{' . $childRenderer->renderNodes($node->children()) . '}';
