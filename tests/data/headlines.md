@@ -1,16 +1,24 @@
-Head 1
-======
+Head 1, section
+===============
 
-Lorem ipsum
+Section contents.
 
-## Head 2
+## Head 2, subsection
 
-Dolor!
+Subsection contents.
 
-### Head 3
+### Head 3, subsubsection
 
-drei!
+Subsubsection contents.
 
-#### Par
+#### Head 4, paragraph
 
-par par
+Paragraph contents.
+
+##### Head 5, subparagraph
+
+Subparagraph contents.
+
+###### Head 6, also subparagraph
+
+Deeper subparagraph contents.
