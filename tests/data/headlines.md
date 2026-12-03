@@ -21,4 +21,4 @@ Subparagraph contents.
 
 ###### Head 6, also subparagraph
 
-Deeper subparagraph contents.
+Non-nested subparagraph contents.
